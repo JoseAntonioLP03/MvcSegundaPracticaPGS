@@ -1,0 +1,22 @@
+﻿@model List<Comic>
+
+<h1 style="color:blue"> Comics SQL y ORACLE</h1>
+
+<a class="btn btn-outline-success" asp-controller="Comics" asp-action="Create">
+    Crear Comic
+</a>
+
+<br />
+<div style="display:flex">
+    @foreach (Comic comic in Model)
+    {
+        <div>
+            <img style="height:200px;width:100px;display:inline" src="@comic.IMAGEN"/>
+            <h3>@comic.NOMBRE</h3>
+            <p>@comic.DESCRIPCION</p>
+            <a class="btn btn-outline-primary" asp-controller="Comics" asp-action="Details" asp-route-id="@comic.IDCOMIC">
+                Detalles
+            </a>
+        </div>
+    }
+</div>

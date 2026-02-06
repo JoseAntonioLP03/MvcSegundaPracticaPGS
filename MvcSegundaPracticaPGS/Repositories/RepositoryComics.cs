@@ -39,6 +39,7 @@ namespace MvcSegundaPracticaPGS.Repositories
             }
             return comics;
         }
+        //Crear
         public void CreateComic(Comic com)
         {
             var consulta = from datos in this.tablaComic.AsEnumerable()
